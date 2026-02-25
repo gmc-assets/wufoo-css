@@ -1,0 +1,77 @@
+/* ============================= */
+/* GELMAN WUFOO – TIGHT LAYOUT  */
+/* ============================= */
+
+/* Reduce overall form width slightly for cleaner look */
+.wufoo {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Reduce spacing between fields */
+.wufoo li {
+  margin-bottom: 8px !important;
+  padding: 0 !important;
+}
+
+/* Tighten section headers */
+.wufoo h3 {
+  margin: 10px 0 6px 0 !important;
+  font-size: 18px !important;
+}
+
+/* Tighten label spacing */
+.wufoo label.desc {
+  margin-bottom: 3px !important;
+  font-size: 14px !important;
+  font-weight: 600;
+}
+
+/* Reduce helper text spacing */
+.wufoo .instruct {
+  margin-top: 2px !important;
+  margin-bottom: 4px !important;
+  font-size: 12px !important;
+}
+
+/* Make inputs more compact */
+.wufoo input.text,
+.wufoo textarea,
+.wufoo select {
+  padding: 5px 6px !important;
+  font-size: 14px !important;
+  border-radius: 4px !important;
+}
+
+/* Reduce textarea height */
+.wufoo textarea {
+  min-height: 70px !important;
+}
+
+/* Tighten spacing for checkboxes and radio buttons */
+.wufoo .choice {
+  margin-bottom: 4px !important;
+}
+
+/* Reduce spacing above submit button */
+.wufoo .buttons {
+  margin-top: 12px !important;
+}
+
+/* Slightly tighten submit button padding */
+.wufoo input.btTxt {
+  padding: 8px 18px !important;
+  font-size: 14px !important;
+  border-radius: 4px !important;
+}
+
+/* Reduce top padding so logo stays but space shrinks */
+#container {
+  padding-top: 15px !important;
+}
+
+/* Keep logo clean but not oversized */
+#logo img {
+  max-height: 70px;
+  height: auto;
+}
